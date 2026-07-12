@@ -2,3 +2,5 @@
 
 echo "Preparing deployment..."
 echo "Validating environment..."
+echo "Starting deployment..."
+echo "Deployment workflow initialized."
