@@ -10,3 +10,10 @@ validating, and managing Linux-based infrastructure environments.
 - Terraform initialization
 - Configuration validation
 - Service health checks
+
+## Requirements
+
+- Linux
+- Docker
+- Terraform
+- Bash
