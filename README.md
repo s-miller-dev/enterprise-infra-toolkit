@@ -17,3 +17,8 @@ validating, and managing Linux-based infrastructure environments.
 - Docker
 - Terraform
 - Bash
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep changes focused and document
+new deployment behavior.
